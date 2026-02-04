@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sample Layout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container" style="display: flex; height: 100vh;">
+
+    <section style="display: flex; flex-direction: column; gap: 10px; flex: 1;">
+
+        <div class="mouse coords">
+            <h3>Mouse Coordinate</h3>
+            <p id="coords"> X: 0, Y: 0</p> 
+        </div>
+
+        <div class="key-press">
+            <h3>Key Press</h3>
+            <p id="key">Press any key</p>
+        </div>
+
+    </section>
+
+
+    <section class="button-state">
+      <button id="myBtn">My Button</button>
+      <p id="btnState">Button not clicked</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
